@@ -1,0 +1,28 @@
+title: "Rejwan | Research & Engineering"
+email: "you@example.com"
+github_username: "rejwanuddin"
+description: "Researcher in Renewable Energy, Power Electronics & Embedded Systems"
+baseurl: ""
+url: "https://rejwanuddin.github.io" # change to your URL
+theme: minima
+
+# Navigation
+nav:
+  - title: "Home"
+    url: "/"
+  - title: "About"
+    url: "/about/"
+  - title: "Research"
+    url: "/research/"
+  - title: "Projects"
+    url: "/projects/"
+  - title: "Publications"
+    url: "/publications/"
+  - title: "Teaching"
+    url: "/teaching/"
+  - title: "CV"
+    url: "/cv/"
+
+# Social links
+linkedin: "https://www.linkedin.com/in/yourprofile"
+google_scholar: "https://scholar.google.com/citations?user=REPLACE_WITH_ID"
